@@ -21,37 +21,51 @@
 <body>
 <main>
   <header><div class="dot" aria-hidden="true"></div><h1>Home IPTV – Privacy policy</h1></header>
-  <p class="updated">Last updated: 11 December 2026</p>
+  <p class="updated">Last updated: 12 December 2026</p>
 
   <div class="box">
-    <p><strong>In short:</strong> Home IPTV is an app for Samsung TVs that plays the channels of your own IPTV provider. It has no ads and no tracking. Your IPTV login, favourites and settings stay on your TV. To check your subscription, the app sends our licence service your TV's ID and country; the service asks Samsung and keeps no customer database. Payments go through Samsung, and we never see your card.</p>
+    <p><strong>In short:</strong> Home IPTV is an app for Samsung TVs that plays the channels of your own IPTV provider. It has no ads and no tracking. Your IPTV login, favourites and settings stay on your TV. If you choose to send your playlist from your phone, it passes through our licence service once, and is deleted as soon as your TV has it. To check your subscription, the app sends our licence service your TV's ID, MAC address and country; the service asks Samsung, and keeps no customer database apart from the TVs we have given Home IPTV for life. Payments go through Samsung, and we never see your card.</p>
   </div>
 
   <h2>Who makes Home IPTV</h2>
   <p>Home IPTV is made by Mustafa Alsaeede. For questions about privacy, write to <a href="mailto:mustafaalsaeede@gmail.com">mustafaalsaeede@gmail.com</a>.</p>
 
   <h2>What stays on your TV</h2>
-  <p>The app keeps these in its own storage on your TV. They are never sent to us:</p>
+  <p>The app keeps these in its own storage on your TV. They are never sent to us, except as described under "Who the app talks to" and "Adding your playlist from your phone" below:</p>
   <ul>
     <li>your IPTV server address, username and password, or your playlist link;</li>
     <li>your favourites, the channels you watched recently, and your settings;</li>
-    <li>the last answer about your subscription (whether it is active, and until when), so that the app keeps working for a short while if our licence service cannot be reached.</li>
+    <li>the last answer about your subscription (whether it is active, and until when), so that the app keeps working for a short while if our licence service cannot be reached;</li>
+    <li>your TV's MAC address (the network card's number) and a device key the app makes up, both shown on the sign-in screen.</li>
   </ul>
   <p>Uninstalling the app deletes all of this from the TV.</p>
 
   <h2>Who the app talks to</h2>
   <ul>
     <li><strong>Your IPTV provider.</strong> The app connects straight to your provider's server, with the login you entered, to load and play your channels, programme information and channel logos. Your provider's own privacy policy applies to that.</li>
-    <li><strong>Samsung.</strong> You buy the subscription through Samsung Checkout with your Samsung account. Samsung's privacy policy applies to the purchase. We never see your card or payment details.</li>
+    <li><strong>Samsung.</strong> You buy the subscription, or Home IPTV for life, through Samsung Checkout with your Samsung account. Samsung's privacy policy applies to the purchase. We never see your card or payment details.</li>
     <li><strong>Our licence service.</strong> To check whether your subscription is active, the app sends it:
       <ul>
         <li>your TV's unique ID (a number Samsung gives each TV, so that the subscription belongs to that TV);</li>
+        <li>your TV's MAC address, so that a TV we have given Home IPTV for life is recognised (see below);</li>
         <li>your TV's country setting (prices and products differ per country);</li>
         <li>the purchase number of your subscription, when you buy it or turn off renewal.</li>
       </ul>
-      The service asks Samsung Checkout about the subscription for that TV and passes the answer back. It keeps no database of customers. It runs on Cloudflare, which may keep technical logs, such as IP addresses, for a short time.</li>
+      The service asks Samsung Checkout about the purchases for that TV and passes the answer back. It keeps no database of customers, apart from the list described under "Home IPTV given for life". It runs on Cloudflare, which may keep technical logs, such as IP addresses, for a short time.</li>
   </ul>
-  <p>We use the TV ID and the purchase number only to provide the subscription you bought (in EU terms: to carry out our contract with you). Samsung and Cloudflare may process data in other countries than yours.</p>
+  <h2>Adding your playlist from your phone</h2>
+  <p>The sign-in screen shows a QR code, your TV's MAC address and a device key. If you scan the code, or open our page and type the MAC address and key, you can type your playlist link or IPTV login on your phone instead of with the remote. Then:</p>
+  <ul>
+    <li>the page sends what you typed to our licence service, filed under your TV's MAC address and device key;</li>
+    <li>while the sign-in screen is open, your TV asks our licence service every few seconds whether something has arrived for its MAC address and key, and picks it up;</li>
+    <li>our licence service deletes it as soon as your TV has picked it up, or after 30 minutes if it never does. It is not written to any log.</li>
+  </ul>
+  <p>Without the device key, nobody can send a playlist to your TV or pick one up. This is optional: you can always type everything on the TV instead.</p>
+
+  <h2>Home IPTV given for life</h2>
+  <p>We can give a TV Home IPTV for life, free: for example to family, friends or testers, or to sort out a problem with a purchase. We do that only when you ask for it or agree to it. Our licence service then keeps your TV's MAC address, the date, and a short note for our own use (for example your name), until we remove it. Ask us at any time and we remove it.</p>
+
+  <p>We use the TV ID and the purchase number only to provide what you bought, the MAC address, device key and what you send from your phone only to sign your TV in, and the MAC address also to recognise a TV given Home IPTV for life (in EU terms: to carry out our contract with you, at your request). Samsung and Cloudflare may process data in other countries than yours.</p>
 
   <h2>What we do not do</h2>
   <ul>
@@ -62,7 +76,7 @@
   </ul>
 
   <h2>Your rights</h2>
-  <p>You can ask us at <a href="mailto:mustafaalsaeede@gmail.com">mustafaalsaeede@gmail.com</a> what we hold about you, and ask us to correct or delete it. Since we keep no customer database, there is usually nothing beyond what Samsung keeps for your purchase. In the EU you can also complain to your data protection authority.</p>
+  <p>You can ask us at <a href="mailto:mustafaalsaeede@gmail.com">mustafaalsaeede@gmail.com</a> what we hold about you, and ask us to correct or delete it. Since we keep no customer database, there is usually nothing beyond what Samsung keeps for your purchase, and, if we gave your TV Home IPTV for life, its MAC address, the date and our note. In the EU you can also complain to your data protection authority.</p>
   <p>To cancel your subscription, use Settings &gt; Subscription in the app, or your Samsung account.</p>
 
   <h2>Children</h2>
