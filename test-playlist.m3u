@@ -1,0 +1,14 @@
+#EXTM3U
+# Home IPTV test playlist.
+# Free test streams that their owners publish for testing video players, plus
+# two open films made by the Blender Foundation (Creative Commons licence).
+# Use it for Samsung's reviewers, for store screenshots and for your own tests.
+# It contains no TV channels.
+#EXTINF:-1 group-title="Test streams",Apple test stream (TS)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 group-title="Test streams",Apple test stream (16:9)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 group-title="Open films",Big Buck Bunny
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 group-title="Open films",Tears of Steel
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
